@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sign in · Sales Intelligence</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+<div class="auth">
+  <section class="auth-form-wrap">
+    <form class="auth-form" id="login-form" novalidate>
+      <div class="brand"><div class="brand-icon"><i data-lucide="crosshair"></i></div>
+        <div class="brand-text"><span class="label">B2B Platform</span><span class="brand-title">Sales Intelligence</span></div></div>
+      <div><h1 class="h-xl">Sign in</h1><p class="muted" style="margin-top:6px">Access your company workspace.</p></div>
+      <div class="form-error" id="form-error" role="alert"></div>
+      <div class="field"><label class="label" for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+      <div class="field"><label class="label" for="password">Password</label><input id="password" name="password" type="password" autocomplete="current-password" required></div>
+      <button class="btn block" type="submit">Sign in <i data-lucide="arrow-right"></i></button>
+      <p class="auth-switch">No account? <a href="/register">Create a workspace</a></p>
+    </form>
+  </section>
+  <section class="auth-art" aria-hidden="true">
+    <svg class="bg" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+      <defs><pattern id="g" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M10 0H0V10" fill="none" stroke="#111827" stroke-width=".25"/></pattern></defs>
+      <rect width="400" height="300" fill="url(#g)" opacity=".5"/>
+      <g fill="none" stroke="#111827" stroke-width=".4" opacity=".6"><circle cx="260" cy="130" r="30"/><circle cx="260" cy="130" r="60"/><circle cx="260" cy="130" r="90"/><circle cx="260" cy="130" r="120"/>
+      <path d="M260 0V300M0 130H400"/><rect x="60" y="60" width="80" height="80"/><path d="M60 60L140 140M140 60L60 140"/><path d="M40 250L90 200L140 250Z"/></g>
+    </svg>
+    <div class="auth-art-copy"><span class="badge" style="align-self:flex-start">Prospect research</span>
+      <p class="h-xl">Know the company. Match the product. Write the message.</p></div>
+  </section>
+</div>
+<div id="toasts" class="toasts"></div>
+<script src="https://unpkg.com/lucide@0.263.1/dist/umd/lucide.min.js"></script>
+<script type="module" src="/js/pages/login.js"></script>
+</body>
+</html>
